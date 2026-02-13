@@ -1,0 +1,39 @@
+# Bilingual News AI - Phase 1 Dependencies
+
+# AI/LLM
+anthropic>=0.18.0
+
+# Voice - Speech to Text
+deepgram-sdk>=3.0.0
+
+# Voice - Text to Speech
+elevenlabs>=1.0.0
+# google-cloud-texttospeech>=2.14.0  # Uncomment if using Google TTS
+
+# News & Financial Data
+requests>=2.28.0
+yfinance==0.2.28
+multitasking==0.0.11
+feedparser>=6.0.10
+
+# StockTwits Sentiment Analysis (no API key needed)
+vaderSentiment>=3.3.2
+pandas>=1.5.0
+
+# Web Framework
+streamlit>=1.30.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Audio Processing (optional)
+numpy>=1.21.0
+pydub>=0.25.1
+
+# Async Support
+aiohttp>=3.8.0
+
+# Testing
+pytest>=7.0.0
